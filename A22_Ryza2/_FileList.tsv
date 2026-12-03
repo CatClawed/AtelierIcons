@@ -2,9 +2,9 @@ filename	folder	source_name
 ice	A22_Ryza2	ryza2-ice
 fire	A22_Ryza2	ryza2-fire
 physical	A22_Ryza2	ryza2-physical
-lightning	A22_Ryza2	ryza2-lightning
+bolt	A22_Ryza2	ryza2-bolt
 magic	A22_Ryza2	ryza2-magic
-wind	A22_Ryza2	ryza2-wind
+air	A22_Ryza2	ryza2-air
 small-enemy	A22_Ryza2	ryza2-small-enemy
 medium-enemy	A22_Ryza2	ryza2-medium-enemy
 large-enemy	A22_Ryza2	ryza2-large-enemy
@@ -94,3 +94,4 @@ type-debuff	A22_Ryza2	ryza2-type-debuff
 type-heal	A22_Ryza2	ryza2-type-heal
 type-synthesis	A22_Ryza2	ryza2-type-synthesis
 type-weapon	A22_Ryza2	ryza2-type-weapon
+ryza	A22_Ryza2	ryza2-ryza
