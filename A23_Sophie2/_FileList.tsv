@@ -44,12 +44,12 @@ category-armor	A22_Ryza2	ryza2-category-armor
 category-accessories	A22_Ryza2	ryza2-category-accessories
 category-tools	A22_Ryza2	ryza2-category-tools
 category-key-items	A22_Ryza2	ryza2-category-key-items
-element-fire	A23_Sophie2	sophie2-element-fire
-element-ice	A23_Sophie2	sophie2-element-ice
+element-fire	A22_Ryza2	ryza2-fire
+element-ice	A22_Ryza2	ryza2-ice
 element-light	A23_Sophie2	sophie2-element-light
-element-lightning	A23_Sophie2	sophie2-element-lightning
-element-magic	A23_Sophie2	sophie2-element-magic
-element-wind	A23_Sophie2	sophie2-element-wind
+element-lightning	A22_Ryza2	ryza2-bolt
+element-magic	A22_Ryza2	ryza2-magic
+element-wind	A22_Ryza2	ryza2-air
 element-physical	A22_Ryza2	ryza2-physical
 race-puni	A23_Sophie2	sophie2-race-puni
 race-ghost	A23_Sophie2	sophie2-race-ghost
